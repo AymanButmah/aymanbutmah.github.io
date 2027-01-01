@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none';"
+    />
+    <title>أيمن البطمة | مصمم ومهندس برمجيات</title>
+    <meta
+      name="description"
+      content="أيمن البطمة يصمم تطبيقات الهاتف والمواقع والموشن جرافيك، ويبني البرمجيات أيضاً. شاهد Qutrek وQualyTaste وAlpha Tools و11 مشروعاً آخر."
+    />
+    <meta property="og:title" content="أيمن البطمة | مصمم ومهندس برمجيات" />
+    <meta
+      property="og:description"
+      content="تطبيقات هاتف ومواقع وموشن جرافيك. متاح للعمل بدوام كامل وللمشاريع الحرة."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aymanbutmah.github.io/ar.html" />
+    <meta property="og:image" content="https://aymanbutmah.github.io/assets/icons/share.jpg?v=5" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="فارس وتنين أزرق صغير أمام بوابة قلعة" />
+    <meta property="og:site_name" content="أيمن البطمة" />
+    <meta property="og:locale" content="ar_PS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://aymanbutmah.github.io/ar.html" />
+    <link rel="alternate" hreflang="en" href="https://aymanbutmah.github.io/" />
+    <link rel="alternate" hreflang="ar" href="https://aymanbutmah.github.io/ar.html" />
+    <link rel="alternate" hreflang="x-default" href="https://aymanbutmah.github.io/" />
+    <meta name="theme-color" content="#0d1428" />
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/icons/icon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="assets/icons/icon-180.png" />
+    <link rel="stylesheet" href="dist/app-ar.css?v=cf25cd02" />
+    <script defer src="dist/app-ar.js?v=31dc974b"></script>
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="assets/fonts/MarkaziText-arabic-400_700.woff2"
+      crossorigin
+    />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Rakkas-arabic-400.woff2" crossorigin />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "أيمن البطمة",
+        "jobTitle": "مصمم ومهندس برمجيات",
+        "url": "https://aymanbutmah.github.io/",
+        "image": "https://aymanbutmah.github.io/assets/icons/share.jpg",
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "جامعة بيت لحم" },
+        "knowsLanguage": ["ar", "en", "he"],
+        "sameAs": [
+          "https://www.linkedin.com/in/aymanbutmah/",
+          "https://www.behance.net/aymanbutmah",
+          "https://github.com/AymanButmah"
+        ]
+      }
+    </script>
+    <noscript
+      ><style>
+        #loader {
+          display: none;
+        }
+      </style></noscript
+    >
+  </head>
+  <body data-scene="load" data-frame="out">
+    <main id="stage">
+      <a class="btn plain" href="work/ar/">اقرأ النسخة المبسطة</a>
+      <canvas id="world" aria-hidden="true"></canvas>
+      <div id="veil" aria-hidden="true"></div>
+
+      <!-- things that sit inside the picture and move with the camera -->
+      <div id="props">
+        <h1 class="title" id="title">
+          <span class="nm"><i>أيمن</i> <i>البطمة</i></span
+          ><span class="rl" id="role"></span><span class="sn" id="since"></span>
+        </h1>
+
+        <div class="prop out" id="p-door">
+          <button class="sign" id="enter">
+            <svg viewBox="0 0 220 100" aria-hidden="true">
+              <defs>
+                <linearGradient id="wd" x2="0" y2="1">
+                  <stop offset="0" stop-color="#a06a36" />
+                  <stop offset=".5" stop-color="#7f4f25" />
+                  <stop offset="1" stop-color="#5a3417" />
+                </linearGradient>
+                <linearGradient id="ir" x2="0" y2="1">
+                  <stop offset="0" stop-color="#b9c1cd" />
+                  <stop offset=".5" stop-color="#727a87" />
+                  <stop offset="1" stop-color="#3c424d" />
+                </linearGradient>
+                <g id="lk">
+                  <ellipse rx="6.3" ry="4" fill="none" stroke="#0f1116" stroke-width="4.8" />
+                  <ellipse rx="6.3" ry="4" fill="none" stroke="url(#ir)" stroke-width="2.5" />
+                  <path
+                    d="M-4.4-3.3Q0-5 4.4-3.3"
+                    fill="none"
+                    stroke="#e6ebf2"
+                    stroke-width=".9"
+                    stroke-linecap="round"
+                  />
+                </g>
+                <g id="le">
+                  <path d="M-6 0H6" stroke="#0f1116" stroke-width="5.4" stroke-linecap="round" />
+                  <path d="M-6 0H6" stroke="#8a93a1" stroke-width="2.9" stroke-linecap="round" />
+                  <path d="M-5.4-.8H5.4" stroke="#dfe5ec" stroke-width=".9" stroke-linecap="round" />
+                </g>
+              </defs>
+              <g>
+                <use href="#lk" transform="translate(100.8 13.7) rotate(157.5)" />
+                <use href="#le" transform="translate(92.5 17.2) rotate(157.5)" />
+                <use href="#lk" transform="translate(84.2 20.6) rotate(157.5)" />
+                <use href="#le" transform="translate(75.8 24.1) rotate(157.5)" />
+                <use href="#lk" transform="translate(67.5 27.5) rotate(157.5)" />
+                <use href="#le" transform="translate(59.2 30.9) rotate(157.5)" />
+                <use href="#lk" transform="translate(50.8 34.4) rotate(157.5)" />
+                <use href="#le" transform="translate(42.5 37.8) rotate(157.5)" />
+                <use href="#lk" transform="translate(34.2 41.3) rotate(157.5)" />
+                <use href="#lk" transform="translate(119.2 13.7) rotate(22.5)" />
+                <use href="#le" transform="translate(127.5 17.2) rotate(22.5)" />
+                <use href="#lk" transform="translate(135.8 20.6) rotate(22.5)" />
+                <use href="#le" transform="translate(144.2 24.1) rotate(22.5)" />
+                <use href="#lk" transform="translate(152.5 27.5) rotate(22.5)" />
+                <use href="#le" transform="translate(160.8 30.9) rotate(22.5)" />
+                <use href="#lk" transform="translate(169.2 34.4) rotate(22.5)" />
+                <use href="#le" transform="translate(177.5 37.8) rotate(22.5)" />
+                <use href="#lk" transform="translate(185.8 41.3) rotate(22.5)" />
+              </g>
+              <path
+                d="M104 9a6 6 0 1 0 12 0a6 6 0 1 0-12 0Z"
+                fill="url(#ir)"
+                stroke="#0f1116"
+                stroke-width="2.4"
+              />
+              <path
+                d="M107 6.6q3-2.4 5.6-.6"
+                fill="none"
+                stroke="#e6ebf2"
+                stroke-width="1.3"
+                stroke-linecap="round"
+              />
+              <path
+                d="M12 42Q110 36 208 42q-1 8 6 24-7 14-6 23-98 6-196 0 1-9-6-23 7-16 6-24Z"
+                fill="url(#wd)"
+                stroke="#20120a"
+                stroke-width="4"
+                stroke-linejoin="round"
+              />
+              <g fill="none" stroke="#4a2a12" stroke-width="1.6" stroke-linecap="round" opacity=".75">
+                <path d="M20 52q50-5 88-2t92-1M16 78q44 5 90 2t96 1M44 60q10-3 22 0M150 72q14 3 28 0" />
+              </g>
+              <path
+                d="M18 48.5Q110 42.5 202 48.5q0 8 5 17.5-5 9-5 17.5-92 5.5-184 0 0-8.5-5-17.5 5-9.5 5-17.5Z"
+                fill="none"
+                stroke="#e0b25c"
+                stroke-width="2.2"
+              />
+              <g fill="#3b3f49" stroke="#15171d" stroke-width="2">
+                <path d="M20 39.8h10v51H20zM190 39.8h10v51h-10z" />
+              </g>
+              <g fill="#aab2bf">
+                <circle cx="25" cy="50" r="2.3" />
+                <circle cx="25" cy="80" r="2.3" />
+                <circle cx="195" cy="50" r="2.3" />
+                <circle cx="195" cy="80" r="2.3" />
+              </g>
+              <g fill="none">
+                <path d="M25 38v7M195 38v7" stroke="#0f1116" stroke-width="7" stroke-linecap="round" />
+                <path d="M25 38v7M195 38v7" stroke="#949dab" stroke-width="3.4" stroke-linecap="round" />
+              </g></svg
+            ><b>ملف الأعمال</b>
+          </button>
+        </div>
+        <button class="hit out" id="o-knight" aria-label="رد التحية على أيمن"></button>
+        <button class="hit out" id="o-dragon" aria-label="ربّت على التنين"></button>
+
+        <button class="hit in" id="i-knight" aria-label="نبذة عني">
+          <span class="tag">نبذة عني<em></em></span>
+        </button>
+        <button class="hit in" id="i-scroll" aria-label="تواصل">
+          <span class="tag">تواصل<em></em></span>
+        </button>
+        <button class="hit in" id="i-dragon" aria-label="ربّت على التنين النائم"></button>
+        <button class="screen in" id="i-screen" aria-label="شاهد المشاريع">
+          <span class="scr"
+            ><b>شاهد<br />المشاريع<em></em></b
+          ></span>
+        </button>
+        <div class="bubble" id="bubble" role="status"></div>
+      </div>
+
+      <div id="loader">
+        <div class="bar" role="progressbar" aria-label="جارٍ التحميل" aria-valuemin="0" aria-valuemax="100">
+          <span class="blade"><i></i></span
+          ><svg viewBox="0 0 440 60" aria-hidden="true">
+            <defs>
+              <linearGradient id="hg" x2="0" y2="1">
+                <stop offset="0" stop-color="#f7dc92" />
+                <stop offset=".5" stop-color="#c8953a" />
+                <stop offset="1" stop-color="#7a4d16" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M94 18H408L434 30L408 42H94Z"
+              fill="none"
+              stroke="#1a0f08"
+              stroke-width="4"
+              stroke-linejoin="round"
+            />
+            <path d="M98 30H404" stroke="#1a0f08" stroke-width="1.6" opacity=".45" />
+            <path d="M98 20.6H406" stroke="#fff6df" stroke-width="1.4" opacity=".4" />
+            <path d="M26 21H82V39H26Z" fill="#6b2318" stroke="#1a0f08" stroke-width="3.4" />
+            <path d="M34 21l8 18M46 21l8 18M58 21l8 18M70 21l8 18" stroke="#d89a5a" stroke-width="2.6" />
+            <path
+              d="M80 6q9-4 14 0q-3 12 3 24q-6 12-3 24q-5 4-14 0q4-12 1-24q3-12-1-24Z"
+              fill="url(#hg)"
+              stroke="#1a0f08"
+              stroke-width="3.4"
+              stroke-linejoin="round"
+            />
+            <circle cx="16" cy="30" r="12" fill="url(#hg)" stroke="#1a0f08" stroke-width="3.4" />
+            <circle cx="16" cy="30" r="4.6" fill="#9c2a22" stroke="#1a0f08" stroke-width="1.8" />
+            <path d="M89 24l5 6-5 6-5-6Z" fill="#9c2a22" stroke="#1a0f08" stroke-width="1.6" />
+          </svg>
+        </div>
+        <p id="tip">الباب ليس مقفلاً، ولم يكن كذلك يوماً.</p>
+        <button class="btn" id="skip">تخطٍّ</button>
+      </div>
+
+      <nav id="nav" aria-label="القائمة الرئيسية">
+        <button class="btn back" id="back" aria-label="العودة إلى باب القلعة">→</button>
+        <a href="#about">نبذة عني</a><a href="#work">الأعمال</a><a href="#contact">تواصل</a
+        ><a href="#cv">السيرة الذاتية</a>
+      </nav>
+      <div id="tools">
+        <button class="btn" data-reading aria-label="Aa، خيارات لقراءة أسهل" title="قراءة أسهل">
+          Aa
+        </button>
+        <a class="btn" data-language href="index.html" hreflang="en" lang="en" title="English">English</a>
+        <button class="btn" id="sound">
+          <svg class="speaker" viewBox="0 0 11 10" width="22" height="20" aria-hidden="true">
+            <path d="M0 3h2V2h1V1h1V0h1v10H4V9H3V8H2V7H0Z" />
+            <path class="waves" d="M6 3h1v4H6ZM8 1h1v1h1v6H9v1H8V8h1V2H8Z" />
+            <path
+              class="cross"
+              d="M6 3h1v1h1v1h1V4h1V3h1v1h-1v1H9v1h1v1h1v1h-1V7H9V6H8v1H7v1H6V7h1V6h1V5H7V4H6Z"
+            />
+          </svg>
+        </button>
+      </div>
+      <p id="swipe">اسحب لترى الغرفة</p>
+    </main>
+
+    <!-- the computer -->
+    <section id="os" class="over" role="dialog" aria-modal="true" aria-labelledby="wtitle" hidden>
+      <div class="osbar">
+        <img src="assets/art/icon.png" alt="" width="26" height="26" loading="lazy" /><b>نظام أيمن</b
+        ><span class="grow"></span
+        ><button class="lk" data-reading aria-label="Aa، خيارات لقراءة أسهل" title="قراءة أسهل">
+          Aa</button
+        ><a class="lk" data-language href="index.html" hreflang="en" lang="en" title="English">English</a
+        ><button id="ossound" class="lk">
+          <svg class="speaker" viewBox="0 0 11 10" width="22" height="20" aria-hidden="true">
+            <path d="M0 3h2V2h1V1h1V0h1v10H4V9H3V8H2V7H0Z" />
+            <path class="waves" d="M6 3h1v4H6ZM8 1h1v1h1v6H9v1H8V8h1V2H8Z" />
+            <path
+              class="cross"
+              d="M6 3h1v1h1v1h1V4h1V3h1v1h-1v1H9v1h1v1h1v1h-1V7H9V6H8v1H7v1H6V7h1V6h1V5H7V4H6Z"
+            />
+          </svg></button
+        ><time id="clock"></time>
+      </div>
+      <div class="desk" id="desk"></div>
+      <div class="win" id="win">
+        <span class="pet" id="pet"
+          ><img
+            src="assets/art/dragon-lying.webp"
+            alt=""
+            width="360"
+            height="256"
+            loading="lazy"
+            decoding="async" /><img
+            class="eyes"
+            src="assets/art/dragon-eyes.webp"
+            alt=""
+            width="96"
+            height="46"
+            loading="lazy"
+            decoding="async"
+        /></span>
+        <p class="petsays" id="petsays" aria-hidden="true"></p>
+        <div class="winbar">
+          <span class="wic" id="wic"></span>
+          <h2 id="wtitle"></h2>
+          <button class="wb" id="wmin" aria-label="تصغير والعودة إلى الغرفة">–</button
+          ><button class="wb" id="wclose" aria-label="إغلاق">×</button>
+        </div>
+        <div class="body" id="body" tabindex="-1"></div>
+      </div>
+    </section>
+
+    <!-- the book -->
+    <section id="book" class="over" role="dialog" aria-modal="true" aria-label="نبذة عني" hidden>
+      <div class="bookbox"><div class="tome" id="tome" tabindex="-1"></div></div>
+      <div class="turn">
+        <button class="btn" id="prev">→ السابق</button><span id="pg" aria-live="polite"></span
+        ><button class="btn" id="next">التالي ←</button
+        ><button class="btn shut" id="shut">أغلق الكتاب</button
+        ><button
+          class="btn aa"
+          data-reading
+          aria-label="Aa، خيارات لقراءة أسهل"
+          title="قراءة أسهل"
+        >
+          Aa
+        </button>
+      </div>
+    </section>
+
+    <!-- a picture, seen large without leaving the page -->
+    <dialog id="viewer" aria-label="صورة">
+      <div class="vtop">
+        <span id="vcount"></span><button class="btn" id="vzoom" aria-pressed="false">تكبير</button
+        ><button class="btn" id="vclose">إغلاق</button>
+      </div>
+      <div class="vpic" id="vpic" tabindex="-1"><img id="vimg" alt="" /></div>
+      <div class="vbot">
+        <button class="btn" id="vprev" aria-label="الصورة السابقة">→</button>
+        <p id="vcap" aria-live="polite"></p>
+        <button class="btn" id="vnext" aria-label="الصورة التالية">←</button>
+      </div>
+    </dialog>
+
+    <!-- for tired eyes, small screens and everybody else -->
+    <dialog id="reading" aria-labelledby="rtitle">
+      <div class="readbox">
+        <h2 id="rtitle">قراءة أسهل</h2>
+        <fieldset>
+          <legend>حجم النص</legend>
+          <div class="steps">
+            <label><input type="radio" name="size" value="0" checked /><span>عادي</span></label>
+            <label><input type="radio" name="size" value="1" /><span>كبير</span></label>
+            <label><input type="radio" name="size" value="2" /><span>كبير جداً</span></label>
+          </div>
+        </fieldset>
+        <label class="choice"
+          ><span><b>خط بسيط</b>خط واضح بدلاً من الخط الزخرفي</span
+          ><input type="checkbox" role="switch" id="rletters"
+        /></label>
+        <label class="choice"
+          ><span><b>تباين أعلى</b>نص أغمق على خلفية بيضاء</span
+          ><input type="checkbox" role="switch" id="rcontrast"
+        /></label>
+        <label class="choice"
+          ><span><b>حركة أقل</b>تبقى القلعة والصفحات ثابتة</span
+          ><input type="checkbox" role="switch" id="rcalm"
+        /></label>
+        <p class="readlinks">
+          <a href="work/ar/">النسخة المبسطة من الموقع</a><a href="work/ar/#credits">الحقوق</a
+          ><a data-language href="index.html" hreflang="en" lang="en">English</a>
+        </p>
+        <button class="btn" id="rclose">تم</button>
+      </div>
+    </dialog>
+
+    <noscript
+      ><p style="position: fixed; inset: auto 0 0; background: #1b2340; color: #fff; padding: 20px">
+        تحتاج القلعة إلى JavaScript. <a style="color: #7fe0ff" href="work/ar/">النسخة المبسطة</a> فيها كل المشاريع من دونها. راسلني على aybutmah@gmail.com أو على         <a style="color: #7fe0ff" href="https://www.behance.net/aymanbutmah">Behance</a>.
+      </p></noscript
+    >
+  </body>
+</html>
